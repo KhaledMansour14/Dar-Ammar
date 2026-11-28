@@ -1,0 +1,27 @@
+{
+  "id": "jazariyyah",
+  "title": "المقدمة الجزرية",
+  "author": "ابن الجزري",
+  "description": "منظومة في علم التجويد",
+  "chapters": [
+    {
+      "id": "jazariyyah_ch01",
+      "order": 1,
+      "title": "المقدمة",
+      "verses": [
+        {
+          "id": "jazariyyah_ch01_v001",
+          "number": 1,
+          "firstHalf": "يقول راجي عفو رب مُسعِدٍ",
+          "secondHalf": "محمد بن محمد بن محمد بن علي بن يوسف الجزري"
+        },
+        {
+          "id": "jazariyyah_ch01_v002",
+          "number": 2,
+          "firstHalf": "الحمد لله وصلى الله",
+          "secondHalf": "على نبيه ومصطفاه محمد"
+        }
+      ]
+    }
+  ]
+}

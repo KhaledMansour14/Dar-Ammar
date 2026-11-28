@@ -1,0 +1,27 @@
+{
+  "id": "tuhfa",
+  "title": "تحفة الأطفال",
+  "author": "سليمان الجمزوري",
+  "description": "منظومة في أحكام التجويد",
+  "chapters": [
+    {
+      "id": "tuhfa_ch01",
+      "order": 1,
+      "title": "الفاتحة",
+      "verses": [
+        {
+          "id": "tuhfa_ch01_v001",
+          "number": 1,
+          "firstHalf": "يقول راجي عفو رب سامع",
+          "secondHalf": "سليمان هو الجمزوري الشافع"
+        },
+        {
+          "id": "tuhfa_ch01_v002",
+          "number": 2,
+          "firstHalf": "الحمد لله مصليا على",
+          "secondHalf": "محمد وآله وصحبه مُعلِّلا"
+        }
+      ]
+    }
+  ]
+}
